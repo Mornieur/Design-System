@@ -125,7 +125,7 @@ Findings:
 
 Important caution:
 
-- the repository currently pairs `next@15.5.4` with `@next/mdx@14.2.33`;
+- the repository currently pairs `next@15.5.22` with `@next/mdx@14.2.33`;
 - because this phase does not require MDX, the implementation removes Next MDX integration instead of expanding it;
 - the dependency may remain installed temporarily, but it is no longer part of the active Next toolchain.
 
