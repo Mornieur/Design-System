@@ -13,7 +13,7 @@ For every tool:
 
 ## Next.js
 
-- Installed version: `15.5.4`
+- Installed version: `15.5.22`
 - Local config: [`../../next.config.ts`](../../next.config.ts), [`../../src/app`](../../src/app)
 - Official docs:
   - https://nextjs.org/docs
@@ -22,7 +22,7 @@ For every tool:
   - the official AI agents guide is valid as conceptual guidance
 - Compatibility note:
   - do **not** instruct agents to read `node_modules/next/dist/docs/`
-  - that directory does not exist in this repository's installed `next@15.5.4`
+  - that directory does not exist in this repository's installed `next@15.5.22`
   - the local bundled-docs flow is not configured here
 - Working rule:
   - prefer local config and code first;
@@ -31,7 +31,7 @@ For every tool:
 
 ## React
 
-- Installed version: `19.1.0`
+- Installed version: `19.1.2`
 - Local usage: public components under [`../../src/components`](../../src/components)
 - Official docs:
   - https://react.dev

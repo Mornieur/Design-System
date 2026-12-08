@@ -65,4 +65,4 @@ Update `[Unreleased]` during normal development. Before a release, move relevant
 
 ### Security
 
-- Nothing yet.
+- Updated Next.js and React to patched 15.5.x and 19.1.x releases for secure documentation deployment.
